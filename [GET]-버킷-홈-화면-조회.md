@@ -41,10 +41,27 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 ```json
 {
     "status": 200,
-    "message": "회원가입 성공입니다",
+    "message": "버킷 리스트 조회 성공입니다.",
     "data": {
-        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxNCwiaWF0IjoxNjA3NjA3NzY5LCJleHAiOjE2MDc2MTg1NjksImlzcyI6InByYWlzZSJ9.Z8KojP0Zd6hnIYibBJ6DCRHSI4pazPBC7cTLVbm6WEg",
-        "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxNCwiaWF0IjoxNjA3NjA3NzY5LCJleHAiOjE2MDgyMTI1NjksImlzcyI6InByYWlzZSJ9.YmdeI8p6lDXOwEyTtHVjMM0w_o2GkerNpwOZvkShg0c"
+        "buckets": [
+            {
+                "id": 1,
+                "bucketName": "국내 한바퀴 돌아보기",
+                "startDate": "2002-02-02 00:00:00",
+                "endDate": "2021-02-05 00:00:00",
+                "bucketState": "3",
+                "categoryId": 1
+            },
+            {
+                "id": 2,
+                "bucketName": "취뽀 성공하기",
+                "startDate": "2021-02-02 00:00:00",
+                "endDate": "2021-03-05 00:00:00",
+                "bucketState": "1",
+                "categoryId": 6
+            }
+        ],
+        "bucketCount": 2
     }
 }
 ```
@@ -58,14 +75,6 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 {
     "status": 400,
     "message": "필요한 값이 없습니다."
-}
-```
-
-- 닉네임 중복 
-```json
-{
-    "status": 400,
-    "message": "닉네임이 존재합니다."
 }
 ```
 
