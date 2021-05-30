@@ -30,10 +30,7 @@
 
 ```
 Default 요청 예시
-http://{{base_url}}/shops?order=기본&location=전체
-
-특정 지역, 정렬 조건 선택 예시
-http://{{base_url}}/shops?order=찜&location=강남구
+http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 ```
 
 
