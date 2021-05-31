@@ -37,6 +37,7 @@
 }
 ```
 
+<img width="300" src="https://user-images.githubusercontent.com/69340410/120215968-5d756600-c271-11eb-80b3-740b0b663c38.png" />
 
 
 #### ㅤ
@@ -80,3 +81,5 @@
     "message": "서버 내부 에러입니다."
 }
 ```
+
+
