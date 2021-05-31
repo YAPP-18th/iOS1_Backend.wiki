@@ -22,6 +22,11 @@
 ### Search
 - [[GET] Bucket, User, Bookmark 검색](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
+### Follow
+
+- [POST] 친구 요청
+- [POST] 친구 수락, 거절
+
 ### Image 
 - [POST] 이미지 Upload
 
