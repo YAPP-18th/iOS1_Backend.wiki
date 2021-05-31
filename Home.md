@@ -9,7 +9,7 @@
 - [[GET] 마이 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [GET] 사용자 페이지
 - [[POST] 닉네임 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
-- [POST] 이메일 존재 여부
+- [[POST] 이메일 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
 
 ### Bucket
 - [POST] Bucket 등록
