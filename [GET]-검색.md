@@ -36,32 +36,79 @@ http://{{base_url}}/api/v2/search?type=my&keyword=여행
 #### ㅤ
 ## Response
 
+<br>
+
+## 유저 검색
+
 ### < Success >
 ```json
 {
     "status": 200,
-    "message": "버킷 리스트 조회 성공입니다.",
-    "data": {
-        "buckets": [
-            {
-                "id": 1,
-                "bucketName": "국내 한바퀴 돌아보기",
-                "startDate": "2002-02-02 00:00:00",
-                "endDate": "2021-02-05 00:00:00",
-                "bucketState": "3",
-                "categoryId": 1
-            },
-            {
-                "id": 2,
-                "bucketName": "취뽀 성공하기",
-                "startDate": "2021-02-02 00:00:00",
-                "endDate": "2021-03-05 00:00:00",
-                "bucketState": "1",
-                "categoryId": 6
-            }
-        ],
-        "bucketCount": 2
-    }
+    "message": "검색 성공입니다.",
+    "data": [
+        {
+            "userId": 5,
+            "nickName": "테스트",
+            "intro": "테스트다",
+            "profileUrl": "sdsdsd",
+            "friendStatus": 1
+        },
+        {
+            "userId": 8,
+            "nickName": "테스트3",
+            "intro": "테스트다",
+            "profileUrl": "dfgzgz",
+            "friendStatus": 1
+        }
+    ]
+}
+```
+
+<br>
+
+## 나의 버킷 검색
+
+```json
+{
+    "status": 200,
+    "message": "검색 성공입니다.",
+    "data": [
+        {
+            "id": 39,
+            "bucketName": "패러글라이딩 도전",
+            "startDate": "2021-03-21 00:00:00",
+            "endDate": "2021-05-02 00:00:00",
+            "bucketState": "1"
+        },
+        {
+            "id": 93,
+            "bucketName": "버킷리스트 제목 여행",
+            "startDate": "2021-03-21 00:00:00",
+            "endDate": "2021-05-05 00:00:00",
+            "bucketState": "3"
+        }
+    ]
+}
+```
+
+<br>
+
+## 북마크 검색
+
+```json
+{
+    "status": 200,
+    "message": "검색 성공입니다.",
+    "data": [
+        {
+            "bucketId": 57,
+            "userId": 19,
+            "bucketName": "북유럽 배낭여행",
+            "bucketState": "3",
+            "endDate": "2021-05-05 00:00:00",
+            "userProfileUrl": "21415"
+        }
+    ]
 }
 ```
 
