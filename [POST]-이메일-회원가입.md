@@ -5,10 +5,10 @@
 
 <br>
 
-<img width="300" src="https://user-images.githubusercontent.com/69340410/120179426-86800180-c245-11eb-9bb2-eabe77a53ab0.png" />
-<img width="300" src="https://user-images.githubusercontent.com/69340410/120179539-b16a5580-c245-11eb-81b7-0bf8421d62c1.png" />
-<img width="300" src="https://user-images.githubusercontent.com/69340410/120180702-0d81a980-c247-11eb-9b5b-362a0979d229.png" />
-<img width="300" src="https://user-images.githubusercontent.com/69340410/120179947-305f8e00-c246-11eb-80d4-45b9fe044836.png" />
+<img width="200" src="https://user-images.githubusercontent.com/69340410/120179426-86800180-c245-11eb-9bb2-eabe77a53ab0.png" />
+<img width="200" src="https://user-images.githubusercontent.com/69340410/120179539-b16a5580-c245-11eb-81b7-0bf8421d62c1.png" />
+<img width="200" src="https://user-images.githubusercontent.com/69340410/120180702-0d81a980-c247-11eb-9b5b-362a0979d229.png" />
+<img width="200" src="https://user-images.githubusercontent.com/69340410/120179947-305f8e00-c246-11eb-80d4-45b9fe044836.png" />
 
 ## Request Header
 ```json
