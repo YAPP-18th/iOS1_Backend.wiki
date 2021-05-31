@@ -14,7 +14,7 @@
 ### Bucket
 - [POST] Bucket 등록
 - [POST] Bucket 수정
-- [GET] Bucket 리스트 조회
+- [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)
 - [POST] Bookmark 추가
 - [DELETE] Bookmark 해제
 - [PUT] Bucket 완료
