@@ -1,5 +1,5 @@
 ## API
-### User
+### User - 아영
 - [[POST] 소셜 로그인/회원가입](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - [[POST] 이메일 로그인](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [[POST] 이메일 회원가입](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
@@ -11,28 +11,29 @@
 - [[POST] 닉네임 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
 - [[POST] 이메일 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
 
-### Bucket
-- [POST] Bucket 등록
-- [POST] Bucket 수정
-- [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)
-- [POST] Bookmark 추가
-- [DELETE] Bookmark 해제
-- [PUT] Bucket 완료
+### Bucket - 아영 & 정균
+- [POST] Bucket 등록 - 아영
+- [POST] Bucket 수정 - 아영
+- [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C) - 정균
+- [GET] Bucket 상세 조회 - 정균
+- [POST] Bookmark 추가 - 아영
+- [DELETE] Bookmark 해제 - 아영
+- [PUT] Bucket 완료 - 아영
 
-### Search
+### Search - 정균
 - [[GET] Bucket, User, Bookmark 검색](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
-### Follow
+### Follow - 정균
 
 - [POST] 친구 요청
 - [POST] 친구 수락, 거절
 
-### Image 
+### Image - 아영
 - [POST] 이미지 Upload
 
-### Alarm
+### Alarm - 정균
 - [GET] 알림 목록 조회
 - [DELETE] 알림 삭제
 
-### Token
+### Token - 아영
 - [POST] 토큰 재발급
