@@ -16,7 +16,8 @@
 ## Request Header
 ```json
 {
-    "Content-Type": "application/json"
+    "Content-Type": "application/json",
+    "token": "[토큰]"
 }
 ```
 
