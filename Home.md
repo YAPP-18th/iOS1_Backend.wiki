@@ -6,7 +6,7 @@
 - [POST] 이메일 인증
 - [[GET] 사용자 정보 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 - [POST] 프로필 수정
-- [GET] 마이 페이지
+- [[GET] 마이 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [GET] 사용자 페이지
 - [POST] 닉네임 존재 여부
 - [POST] 이메일 존재 여부
