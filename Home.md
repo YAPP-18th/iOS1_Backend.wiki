@@ -20,7 +20,7 @@
 - [PUT] Bucket 완료
 
 ### Search
-- [[GET] Bucket, User, Bookmark 검색]()
+- [[GET] Bucket, User, Bookmark 검색](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
 ### Image 
 - [POST] 이미지 Upload
