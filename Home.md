@@ -1,7 +1,7 @@
 ## API
 ### User
 - [[POST] 소셜 로그인/회원가입](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-- [POST] 이메일 로그인
+- [[POST] 이메일 로그인](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [[POST] 이메일 회원가입](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - [POST] 이메일 인증
 - [[GET] 사용자 정보 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
