@@ -4,7 +4,7 @@
 - [POST] 이메일 로그인
 - [POST] 이메일 회원가입
 - [POST] 이메일 인증
-- [GET] 프로필 정보
+- [[GET] 사용자 정보 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 - [POST] 프로필 수정
 - [GET] 마이 페이지
 - [GET] 사용자 페이지
