@@ -20,7 +20,7 @@
 - [PUT] Bucket 완료
 
 ### Search
-- [GET] Bucket, User, Bookmark 검색
+- [[GET] Bucket, User, Bookmark 검색]()
 
 ### Image 
 - [POST] 이미지 Upload
