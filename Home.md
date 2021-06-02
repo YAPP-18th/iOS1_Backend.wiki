@@ -14,7 +14,7 @@
 - [[PUT] 비밀번호 재설정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%9E%AC%EC%84%A4%EC%A0%95)
 
 ### Bucket - 아영 & 정균
-- [POST] Bucket 등록 - 아영
+- [[POST] Bucket 등록](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-Bucket-%EB%93%B1%EB%A1%9D) - 아영
 - [POST] Bucket 수정 - 아영
 - [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C) - 정균
 - [GET] Bucket 상세 조회 - 정균
