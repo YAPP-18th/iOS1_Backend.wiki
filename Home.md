@@ -38,4 +38,4 @@
 - [DELETE] 알림 삭제
 
 ### Token - 아영
-- [POST] 토큰 재발급
+- [[POST] 토큰 재발급](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
