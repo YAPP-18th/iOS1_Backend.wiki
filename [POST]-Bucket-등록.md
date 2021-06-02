@@ -18,26 +18,6 @@
 ```json
 {
   "bucketName": "[버킷 이름]",
-  "categoryId": 2,
-  "content": "[버킷 내용]",
-  "endDate": "2021-07-03",
-  "imageList": [
-    "https://~.png"
-  ],
-  "startDate": "2021-06-01",
-  "state": 2,
-  "tagList": [
-    "태그1",
-    "태그2",
-    "태그3"
-  ]
-}
-```
-
-- 업뎃 예정
-```json
-{
-  "bucketName": "[버킷 이름]",
   "bucketState": 2,
   "categoryId": 2,
   "content": "[버킷 내용]",
