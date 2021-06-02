@@ -36,8 +36,6 @@
 
 - 업뎃 예정
 ```json
-- 업뎃 예정
-```json
 {
   "bucketName": "[버킷 이름]",
   "bucketState": 2,
