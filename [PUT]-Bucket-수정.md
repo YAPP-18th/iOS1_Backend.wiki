@@ -15,7 +15,7 @@
 ```
 
 ## Request Body
-- 업뎃 전(업뎃하면 지울 예정)
+수정 내용과 함께 전체 데이터를 요청 바디에 담습니다.
 ```json
 {
   "bucketName": "[버킷 이름]",
@@ -54,13 +54,13 @@
 }
 ```
 
+
 ### categoryId, bucketState 설명
 
-| Key | 설명                                       |
-| --------- | ------------------------------------------|
-| bucketState     | 2(예정), 3(진행 중), 4(완료)  |
-| categoryId  | 2(여행), 3(취미), 4(소유), 5(재정), 6(건강) 7(목표), 8(조직), 9(봉사), 10(기타) |
-
+| Key | 설명 | 데이터                                       |
+| --------- |--- | ------------------------------------------|
+| bucketState | 2 이상 4 이하의 bucketState만 유효합니다.    | 2(예정), 3(진행 중), 4(완료)  |
+| categoryId  |2 이상 10 이하의 categoryId만 유효합니다. | 2(여행), 3(취미), 4(소유), 5(재정), 6(건강) 7(목표), 8(조직), 9(봉사), 10(기타) |
 
 
 #### ㅤ
@@ -68,20 +68,53 @@
 ### < Success >
 ```json
 {
-  "status": 200,
-  "message": "AccessToken, RefreshToken 발급합니다.",
-  "data": {
-    "accessToken": "[액세스 토큰]",
-    "refreshToken": "[리프레시 토큰]",
-    "accessExpiredAt": "2021-06-21 15:56:28",
-    "refreshExpiredAt": "2021-06-30 19:56:28"
-  }
+  "status": 201,
+  "message": "버킷 등록 성공입니다.",
+  "data": null
 }
 ```
 
 
 #### ㅤ
 ### < Fail >
+
+- 잘못된 날짜 포맷
+```json
+{
+  "status": 400,
+  "message": "날짜 형식 yyyy-MM-dd 입니다.",
+  "data": null
+}
+```
+
+- 버킷 제목 빈 문자열인 경우
+```json
+{
+  "status": 400,
+  "message": "  : 버킷 제목 작성 필수입니다.",
+  "data": null
+}
+```
+
+- 잘못된 bucketState
+2 이상 4 이하의 bucketState만 유효합니다.
+```json
+{
+  "status": 400,
+  "message": "1 : 유효한 버킷 state가 아닙니다.",
+  "data": null
+}
+```
+
+- 잘못된 categoryId
+2 이상 10 이하의 categoryId만 유효합니다.
+```json
+{
+  "status": 400,
+  "message": "11 : 유효한 카테고리 ID가 아닙니다.",
+  "data": null
+}
+```
 
 - 데이터베이스 에러
 ```json
