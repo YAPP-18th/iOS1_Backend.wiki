@@ -18,8 +18,7 @@
 - [[PUT] Bucket 수정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-Bucket-%EC%88%98%EC%A0%95) - 아영
 - [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C) - 정균
 - [GET] Bucket 상세 조회 - 정균
-- [POST] Bookmark 추가 - 아영
-- [DELETE] Bookmark 해제 - 아영
+- [PUT] Bookmark 설정 - 아영
 - [PUT] Bucket 완료 - 아영
 
 ### Search - 정균
