@@ -36,11 +36,13 @@
 
 <br>
 
+```json
 {
     "status": 201,
     "message": "팔로우 응답 성공입니다.",
     "data": false
 }
+```
 
 - 거절 했을 때
 
