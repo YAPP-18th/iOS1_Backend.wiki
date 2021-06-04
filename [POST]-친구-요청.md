@@ -1,0 +1,28 @@
+| 메소드 | 경로                                        | 설명      |
+| ------ | ---------------------------- | --------- |
+| POST    | /follow/request/{friendId} | 버킷 등록 |
+
+<br>
+
+![스크린샷 2021-06-05 오전 2 41 29](https://user-images.githubusercontent.com/45676906/120842343-89615600-c5a7-11eb-8ff1-8f090a16c7db.png)
+
+## Request Header
+```json
+{
+    "Content-Type": "application/json",
+    "token": "[토큰]"
+}
+```
+
+
+
+#### ㅤ
+## Response
+### < Success >
+```json
+{
+    "status": 201,
+    "message": "팔로우 요청 성공입니다.",
+    "data": null
+}
+```
