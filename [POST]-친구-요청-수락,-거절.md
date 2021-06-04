@@ -1,8 +1,9 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /follow/{friendId}/{alarmId} | 친구 요청 수락, 거절 |
+| POST    | /follow/{friendId}/{alarmId}?accept=true | 친구 요청 수락, 거절 |
 
+- accept: true 수락, false 거절
 
 <br>
 
