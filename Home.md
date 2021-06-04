@@ -30,7 +30,7 @@
 - [POST] 친구 수락, 거절
 
 ### Image - 아영
-- [POST] 이미지 Upload
+- [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
 
 ### Alarm - 정균
 - [GET] 알림 목록 조회
