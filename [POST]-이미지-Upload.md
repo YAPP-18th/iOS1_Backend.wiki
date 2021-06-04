@@ -7,6 +7,7 @@
 ## Request Header
 ```json
 {
+    "Content-Type": "multipart/form-data",
     "token": "[토큰]"
 }
 ```
