@@ -34,7 +34,7 @@
 
 ### Alarm - 정균
 - [GET] 알림 목록 조회
-- [DELETE] 알림 삭제
+- [[DELETE] 알림 삭제](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BDELETE%5D-%EC%95%8C%EB%A6%BC-%EB%A1%9C%EA%B7%B8-%EC%82%AD%EC%A0%9C)
 
 ### Token - 아영
 - [[POST] 토큰 재발급](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
