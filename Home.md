@@ -26,7 +26,7 @@
 
 ### Follow - 정균
 
-- [POST] 친구 요청
+- [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD)
 - [POST] 친구 수락, 거절
 
 ### Image - 아영
