@@ -17,8 +17,9 @@
 form-data file로 전송 
 key는 image로 설정 
 ```
-
-
+#### Postman 예시
+<img width="700" src="https://user-images.githubusercontent.com/69340410/120764419-14fcc780-c553-11eb-99ad-efb1de531eee.png" />
+ 
 
 #### ㅤ
 ## Response
