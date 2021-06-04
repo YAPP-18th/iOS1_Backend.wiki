@@ -27,7 +27,7 @@
 ### Follow - 정균
 
 - [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD)
-- [POST] 친구 수락, 거절
+- [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88)
 
 ### Image - 아영
 - [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
