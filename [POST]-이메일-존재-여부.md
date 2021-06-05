@@ -1,6 +1,6 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /api/v2/users/email-check| 이메일 존재 여부 확인 |
+| GET    | /api/v2/users/email-check?email=test@naver.com | 이메일 존재 여부 확인 |
 
 
 
@@ -15,13 +15,6 @@
 ```json
 {
     "Content-Type": "application/json"
-}
-```
-
-## Request Body
-```json
-{
-  "email": "test@naver.com"
 }
 ```
 
