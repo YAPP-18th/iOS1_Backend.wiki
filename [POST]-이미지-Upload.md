@@ -39,32 +39,12 @@ key는 image로 설정
 #### ㅤ
 ### < Fail >
 
-- key 이름 잘못된 경우
-업데이트 예정
-```json
-{
-    "message": "Server Error",
-    "status": 500,
-    "errors": [],
-    "code": "C004"
-}
-```
-
-
-
-- 데이터베이스 에러
-```json
-{
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
-}
-```
-
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
