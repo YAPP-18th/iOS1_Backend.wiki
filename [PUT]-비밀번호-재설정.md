@@ -41,25 +41,19 @@
 - 잘못된 토큰
 ```json
 {
-    "status": 401,
-    "message": "[토큰 관련 메세지]",
-    "data": null
-}
-```
-
-- 데이터베이스 에러
-```json
-{
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
+  "message": "JWT가 없거나 잘못된 값 입니다",
+  "status": 401,
+  "errors": [],
+  "code": "J001"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
