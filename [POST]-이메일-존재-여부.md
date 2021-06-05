@@ -50,21 +50,29 @@
 
 #### ㅤ
 ### < Fail >
-- 데이터베이스 에러
+- 잘못된 이메일 형식
 ```json
 {
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
+  "message": " Invalid Input Value",
+  "status": 400,
+  "errors": [
+    {
+      "field": "email",
+      "value": "test",
+      "reason": "이메일 형식 제대로 입력해주세요."
+    }
+  ],
+  "code": "C001"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
 
-- 이메일 유효성 검사 추가 예정
