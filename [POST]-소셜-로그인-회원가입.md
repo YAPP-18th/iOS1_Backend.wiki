@@ -79,6 +79,15 @@
 }
 ```
 
+- 토큰 잘못된 경우
+```json
+{
+  "message": "Social Login is Token Error",
+  "status": 401,
+  "errors": [],
+  "code": "M006"
+}
+```
 - 데이터베이스 에러
 ```json
 {
