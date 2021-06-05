@@ -49,25 +49,20 @@
 - 닉네임 중복인 경우
 ```json
 {
+  "message": "NickName is Duplication",
   "status": 400,
-  "message": "닉네임 중복입니다.",
-  "data": null
+  "errors": [],
+  "code": "M004"
 }
 ```
 
-- 데이터베이스 에러
-```json
-{
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
-}
-```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
