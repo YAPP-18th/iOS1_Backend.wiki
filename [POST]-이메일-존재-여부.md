@@ -1,6 +1,6 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| GET    | /api/v2/users/email-check?email=test@naver.com | 이메일 존재 여부 확인 |
+| GET    | /api/v2/users/email-check?email=[이메일] | 이메일 존재 여부 확인 |
 
 
 
@@ -10,33 +10,37 @@
 <img width="300" src="https://user-images.githubusercontent.com/69340410/120184215-ad413680-c24b-11eb-9b0f-29c99f917142.png" />
 
 
+### QueryString 설명
 
-## Request Header
-```json
-{
-    "Content-Type": "application/json"
-}
+| Parameter | 설명                                       |
+| --------- | ------------------------------------------|
+| email     | 확인하려는 이메일  |
+
+```
+요청 예시
+http://{{base_url}}/api/v2/users/email-check?email=~
 ```
 
 
 #### ㅤ
 ## Response
 ### < Success >
-- 존재하는 경우
+- 이메일 사용 가능한 경우
 ```json
 {
   "status": 200,
-  "message": "존재하는 회원입니다.",
+  "message": "사용가능한 이메일 입니다.",
   "data": null
 }
 ```
 
-- 존재하지 않는 경우
+- 이메일 사용 불가인 경우(중복)
 ```json
 {
-  "status": 404,
-  "message": "존재하지 않는 회원입니다.",
-  "data": null
+  "message": "Email is Duplication",
+  "status": 400,
+  "errors": [],
+  "code": "M001"
 }
 ```
 
