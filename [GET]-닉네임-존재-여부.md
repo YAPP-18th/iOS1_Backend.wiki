@@ -1,6 +1,7 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /api/v2/users/nickname-check| 닉네임 존재 여부 확인 |
+| GET    | /api/v2/users/nickname-check?nickname=닉네임 | 닉네임 존재 여부 확인 |
+
 
 <br>
 
@@ -13,14 +14,6 @@
     "Content-Type": "application/json"
 }
 ```
-
-## Request Body
-```json
-{
-  "nickname": "애이용"
-}
-```
-
 
 #### ㅤ
 ## Response
