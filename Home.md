@@ -4,7 +4,7 @@
 - [[POST] 이메일 로그인](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 - [[POST] 이메일 회원가입](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - [[GET] 사용자 정보 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
-- [[POST] 프로필 수정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
+- [[PUT] 프로필 수정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 - [[GET] 마이 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [[GET] 사용자 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [[POST] 닉네임 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
