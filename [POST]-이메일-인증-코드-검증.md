@@ -50,25 +50,20 @@
 
 ```json
 {
+  "message": "Email is not Exist",
   "status": 400,
-  "message": "이메일 인증 실패입니다.",
-  "data": null
+  "errors": [],
+  "code": "M000"
 }
 ```
 
-- 데이터베이스 에러
-```json
-{
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
-}
-```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
