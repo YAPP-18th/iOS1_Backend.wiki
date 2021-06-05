@@ -35,10 +35,11 @@
 ```
 
 
-### categoryId, bucketState 설명
+### 필드 설명
 
 | Key | 설명 | 데이터                                       |
 | --------- |--- | ------------------------------------------|
+| endDate | "yyyy-MM-dd" 포맷만 가능    | ex) 2021-07-03  |
 | bucketState | 2 이상 4 이하의 bucketState만 유효합니다.    | 2(예정), 3(진행 중), 4(완료)  |
 | categoryId  |2 이상 10 이하의 categoryId만 유효합니다. | 2(여행), 3(취미), 4(소유), 5(재정), 6(건강) 7(목표), 8(조직), 9(봉사), 10(기타) |
 
@@ -48,8 +49,8 @@
 ### < Success >
 ```json
 {
-  "status": 201,
-  "message": "버킷 등록 성공입니다.",
+  "status": 200,
+  "message": "버킷 수정 성공입니다.",
   "data": null
 }
 ```
@@ -57,22 +58,29 @@
 
 #### ㅤ
 ### < Fail >
-
 - 잘못된 날짜 포맷
 ```json
 {
+  "message": " Invalid Type Value",
   "status": 400,
-  "message": "날짜 형식 yyyy-MM-dd 입니다.",
-  "data": null
+  "errors": [],
+  "code": "C005"
 }
 ```
 
 - 버킷 제목 빈 문자열인 경우
 ```json
 {
+  "message": " Invalid Input Value",
   "status": 400,
-  "message": "  : 버킷 제목 작성 필수입니다.",
-  "data": null
+  "errors": [
+    {
+      "field": "bucketName",
+      "value": "",
+      "reason": "버킷 제목 작성 필수입니다."
+    }
+  ],
+  "code": "C001"
 }
 ```
 
@@ -80,9 +88,16 @@
 2 이상 4 이하의 bucketState만 유효합니다.
 ```json
 {
+  "message": " Invalid Input Value",
   "status": 400,
-  "message": "1 : 유효한 버킷 state가 아닙니다.",
-  "data": null
+  "errors": [
+    {
+      "field": "bucketState",
+      "value": "1",
+      "reason": "유효한 버킷 state가 아닙니다."
+    }
+  ],
+  "code": "C001"
 }
 ```
 
@@ -90,25 +105,36 @@
 2 이상 10 이하의 categoryId만 유효합니다.
 ```json
 {
+  "message": " Invalid Input Value",
   "status": 400,
-  "message": "11 : 유효한 카테고리 ID가 아닙니다.",
-  "data": null
+  "errors": [
+    {
+      "field": "categoryId",
+      "value": "1",
+      "reason": "유효한 카테고리 ID가 아닙니다."
+    }
+  ],
+  "code": "C001"
 }
 ```
 
-- 데이터베이스 에러
+
+- 잘못된 토큰
 ```json
 {
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
+  "message": "JWT가 없거나 잘못된 값 입니다",
+  "status": 401,
+  "errors": [],
+  "code": "J001"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "User is not Exist",
+  "status": 400,
+  "errors": [],
+  "code": "M003"
 }
 ```
