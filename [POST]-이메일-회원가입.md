@@ -47,28 +47,32 @@
 
 #### ㅤ
 ### < Fail >
-- 이미 존재하는 회원인 경우 (이메일 중복 or 닉네임 중복)
+- 이메일 중복
 ```json
 {
+  "message": "Email is Duplication",
   "status": 400,
-  "message": "존재하는 회원입니다.",
-  "data": null
+  "errors": [],
+  "code": "M001"
 }
 ```
 
-- 데이터베이스 에러
+- 닉네임 중복
 ```json
 {
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
+  "message": "NickName is Duplication",
+  "status": 400,
+  "errors": [],
+  "code": "M004"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
