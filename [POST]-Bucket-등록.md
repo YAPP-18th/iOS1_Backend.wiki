@@ -131,9 +131,9 @@
 - 서버 에러
 ```json
 {
-  "message": "User is not Exist",
-  "status": 400,
+  "message": "Server Error",
+  "status": 500,
   "errors": [],
-  "code": "M003"
+  "code": "C004"
 }
 ```
