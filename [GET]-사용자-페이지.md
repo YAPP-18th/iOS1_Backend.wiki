@@ -164,26 +164,30 @@ http://{{base_url}}/api/v2/users/1
 - 존재하지 않는 사용자 조회
 ```json
 {
-  "status": 404,
-  "message": "존재하지 않는 회원입니다.",
-  "data": null
+  "message": "User is not Exist",
+  "status": 400,
+  "errors": [],
+  "code": "M003"
 }
 ```
 
 - 잘못된 토큰
 ```json
 {
-    "status": 401,
-    "message": "[토큰 관련 메세지]",
-    "data": null
+  "message": "JWT가 없거나 잘못된 값 입니다",
+  "status": 401,
+  "errors": [],
+  "code": "J001"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다"
+  "message": "User is not Exist",
+  "status": 400,
+  "errors": [],
+  "code": "M003"
 }
 ```
 
