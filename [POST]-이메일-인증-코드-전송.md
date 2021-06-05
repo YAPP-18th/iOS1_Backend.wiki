@@ -50,35 +50,30 @@
 
 ```json
 {
-  "status": 404,
-  "message": "존재하지 않는 회원입니다.",
-  "data": null
+  "message": "User is not Exist",
+  "status": 400,
+  "errors": [],
+  "code": "M003"
 }
 ```
 
 - 이메일 전송 실패
 ```json
 {
-    "status": 500,
-    "message": "이메일 전송 실패입니다.",
-    "data": null
-}
-```
-
-- 데이터베이스 에러
-```json
-{
-    "status": 500,
-    "message": "데이터베이스 오류입니다.",
-    "data": null
+  "message": "Email Send Error",
+  "status": 500,
+  "errors": [],
+  "code": "P001"
 }
 ```
 
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다."
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
 
