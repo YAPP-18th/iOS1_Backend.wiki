@@ -7,32 +7,37 @@
 
 <img width="300" src="https://user-images.githubusercontent.com/69340410/120183551-cf868480-c24a-11eb-859b-6932648f4b5c.png" />
 
+### QueryString 설명
 
-## Request Header
-```json
-{
-    "Content-Type": "application/json"
-}
+| Parameter | 설명                                       |
+| --------- | ------------------------------------------|
+| nickname     | 확인하려는 닉네임  |
+
+
+```
+요청 예시
+http://{{base_url}}/api/v2/users/nickname-check?nickname=ayoung
 ```
 
 #### ㅤ
 ## Response
 ### < Success >
-- 존재하는 경우
+- 닉네임 사용 가능한 경우
 ```json
 {
   "status": 200,
-  "message": "존재하는 회원입니다.",
+  "message": "사용가능한 닉네임 입니다.",
   "data": null
 }
 ```
 
-- 존재하지 않는 경우
+- 닉네임 사용 불가인 경우(중복)
 ```json
 {
-  "status": 404,
-  "message": "존재하지 않는 회원입니다.",
-  "data": null
+  "message": "NickName is Duplication",
+  "status": 400,
+  "errors": [],
+  "code": "M004"
 }
 ```
 
