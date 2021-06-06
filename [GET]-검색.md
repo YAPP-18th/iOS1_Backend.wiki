@@ -102,12 +102,16 @@ http://{{base_url}}/api/v2/search?type=my&keyword=여행
     "data": [
         {
             "id": 102,
+            "userId": 135,
             "bucketName": "건강 완료",
+            "content": "건강 완료",
+            "createdDate": "2021-06-06 06:40:49",
             "endDate": "2021-06-06 00:00:00",
             "bucketState": 4,
+            "categoryId": 6,
             "userProfileUrl": "profileUrl~~",
-            "bookmark": false,
-            "fin": false
+            "fin": false,
+            "bookmark": true
         }
     ]
 }
