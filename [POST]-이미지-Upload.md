@@ -8,7 +8,7 @@
 ```json
 {
     "Content-Type": "multipart/form-data",
-    "token": "[토큰]"
+    "accessToken": "[토큰]"
 }
 ```
 
