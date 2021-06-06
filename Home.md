@@ -36,7 +36,7 @@
 - [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
 
 ### Alarm - 정균
-- [GET] 알림 목록 조회
+- [[GET] 알림 목록 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%95%8C%EB%A6%BC-%EB%A1%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C)
 - [[DELETE] 알림 삭제](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BDELETE%5D-%EC%95%8C%EB%A6%BC-%EB%A1%9C%EA%B7%B8-%EC%82%AD%EC%A0%9C)
 
 ### Token - 아영
