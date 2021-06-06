@@ -83,8 +83,16 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 - 데이터 누락 
 ```json
 {
+    "message": " Invalid Type Value",
     "status": 400,
-    "message": "필요한 값이 없습니다."
+    "errors": [
+        {
+            "field": "sort",     
+            "value": "",
+            "reason": "typeMismatch"
+        }
+    ],
+    "code": "C005"
 }
 ```
 
