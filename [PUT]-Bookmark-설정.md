@@ -10,7 +10,7 @@
 ## Request Header
 ```json
 {
-    "token": "[토큰]"
+    "accessToken": "[토큰]"
 }
 ```
 
