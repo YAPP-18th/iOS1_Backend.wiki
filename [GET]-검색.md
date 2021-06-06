@@ -101,12 +101,13 @@ http://{{base_url}}/api/v2/search?type=my&keyword=여행
     "message": "검색 성공입니다.",
     "data": [
         {
-            "bucketId": 57,
-            "userId": 19,
-            "bucketName": "북유럽 배낭여행",
-            "bucketState": "3",
-            "endDate": "2021-05-05 00:00:00",
-            "userProfileUrl": "21415"
+            "id": 102,
+            "bucketName": "건강 완료",
+            "endDate": "2021-06-06 00:00:00",
+            "bucketState": 4,
+            "userProfileUrl": "profileUrl~~",
+            "bookmark": false,
+            "fin": false
         }
     ]
 }
