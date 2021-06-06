@@ -17,8 +17,7 @@ http://{{base_url}}/api/v2/users/1
 
 ```json
 {
-    "Content-Type": "application/json",
-    "token": "[토큰]"
+    "accessToken": "[토큰]"
 }
 ```
 
