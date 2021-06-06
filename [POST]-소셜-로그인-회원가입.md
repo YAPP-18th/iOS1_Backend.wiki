@@ -5,6 +5,8 @@
 | POST    | /api/v2/social/kakao| 카카오 로그인 |
 | POST    | /api/v2/social/apple| 애플 로그인 |
 
+'google', 'kakao', 'apple' 대문자 불가능합니다.
+
 <br>
 
 <img width="400" src="https://user-images.githubusercontent.com/69340410/120176378-29cf1780-c242-11eb-88f2-dc2e87840eb2.png" />
@@ -18,21 +20,14 @@
 ```
 
 ## Request Body
-### 구글/카카오
-```json
-{
-  "token": "[소셜 액세스 토큰]"
-}
-```
 
-### 애플
-수정 필요.
 ```json
 {
   "email": "[이메일]",
-  "token": "[identityToken]"
+  "socialId": "[소셜고유ID]"
 }
 ```
+email은 빈문자열("") 이거나 이메일 형식을 따라야 합니다.
 
 #### ㅤ
 ## Response
@@ -70,12 +65,61 @@
 ### < Fail >
 
 
-- 소셜 로그인 요청 에러
+- 소셜 타입 잘못된 경우
 ```json
 {
-    "status": 400,
-    "message": "소셜 로그인 실패입니다.",
-    "data": null
+  "message": "Invalid Type Value",
+  "status": 400,
+  "errors": [
+      {
+          "field": "social_type",
+          "value": "GOogle",
+          "reason": "typeMismatch"
+      }
+   ],
+  "code": "C005"
+}
+```
+
+- 이메일 null인 경우
+```json
+{
+  "message": " Invalid Input Value",
+  "status": 400,
+  "errors": [
+    {
+      "field": "email",
+      "value": "",
+      "reason": "널이어서는 안됩니다"
+    }
+  ],
+  "code": "C001"
+}
+```
+
+- 이메일 형식 잘못된 경우
+```json
+{
+  "message": " Invalid Input Value",
+  "status": 400,
+  "errors": [
+    {
+      "field": "email",
+      "value": "test",
+      "reason": "올바른 형식의 이메일 주소여야 합니다"
+    }
+  ],
+  "code": "C001"
+}
+```
+
+- 회원가입이지만, 이메일 중복인 경우
+```json
+{
+  "message": "Email is Duplication",
+  "status": 400,
+  "errors": [],
+  "code": "M001"
 }
 ```
 
