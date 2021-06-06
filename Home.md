@@ -30,7 +30,7 @@
 
 - [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD) - 정균
 - [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88) - 정균
-- [GET] 친구 리스트 - 아영
+- [[GET] 친구 리스트](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%B9%9C%EA%B5%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) - 아영
 
 ### Image - 아영
 - [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
