@@ -11,7 +11,7 @@
 #### ㅤ
 ## Response
 ### < Success >
-- 닉네임 사용 가능한 경우
+- 버킷 상세 조회
 ```json
 {
     "status": 200,
@@ -33,7 +33,7 @@
                 "imageUrl": "222"
             }
         ],
-         "tags": [
+        "tags": [
             {
                 "id": 1,
                 "tagName": "태그1"
