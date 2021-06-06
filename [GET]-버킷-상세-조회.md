@@ -8,6 +8,16 @@
 ![스크린샷 2021-06-06 오후 12 43 50](https://user-images.githubusercontent.com/45676906/120911757-d8e97400-c6c4-11eb-9fb0-97b90822fb11.png)
 
 
+### ㅤ
+## Request Header
+
+```json
+{
+    "Content-Type": "application/json",
+    "accessToken": "access Token"
+}
+```
+
 #### ㅤ
 ## Response
 ### < Success >
