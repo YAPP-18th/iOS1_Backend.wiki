@@ -33,7 +33,9 @@
             "createdDate": "2021-06-02 04:35:42",
             "endDate": "2020-02-02 00:00:00",
             "bucketState": 2,
-            "categoryId": 2
+            "categoryId": 2,
+            "fin": true,
+            "bookmark": true
         },
         "images": [
             {
