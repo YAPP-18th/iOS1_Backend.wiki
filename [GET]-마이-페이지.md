@@ -12,7 +12,7 @@
 ```json
 {
     "Content-Type": "application/json",
-    "token": "[토큰]"
+    "accessToken": "[토큰]"
 }
 ```
 
