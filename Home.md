@@ -26,10 +26,11 @@
 ### Search - 정균
 - [[GET] Bucket, User, Bookmark 검색](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
-### Follow - 정균
+### Follow - 아영 & 정균
 
-- [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD)
-- [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88)
+- [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD) - 정균
+- [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88) - 정균
+- [GET] 친구 리스트 - 아영
 
 ### Image - 아영
 - [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
