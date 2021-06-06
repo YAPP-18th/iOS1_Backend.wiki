@@ -99,8 +99,10 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 - 서버 에러
 ```json
 {
-    "status": 500,
-    "message": "서버 내부 에러입니다"
+  "message": "Server Error",
+  "status": 500,
+  "errors": [],
+  "code": "C004"
 }
 ```
 ### ㅤ
