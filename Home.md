@@ -12,6 +12,7 @@
 - [[POST] 이메일 인증 코드 전송](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%EC%A0%84%EC%86%A1)
 - [[POST] 이메일 인증 코드 검증](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%EA%B2%80%EC%A6%9D)
 - [[PUT] 비밀번호 재설정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%9E%AC%EC%84%A4%EC%A0%95)
+- [[DELETE] 사용자 탈퇴](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BDELETE%5D-%ED%83%88%ED%87%B4)
 
 ### Bucket - 아영 & 정균
 - [[POST] Bucket 등록](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-Bucket-%EB%93%B1%EB%A1%9D) - 아영
