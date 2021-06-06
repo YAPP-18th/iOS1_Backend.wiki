@@ -1,6 +1,6 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /follow/request/{friendId} | 버킷 등록 |
+| POST    | /api/v2/follow/request/{friendId} | 친구 요청 |
 
 <br>
 
