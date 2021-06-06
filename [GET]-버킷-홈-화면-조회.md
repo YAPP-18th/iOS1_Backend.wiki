@@ -69,19 +69,6 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
                 "userProfileUrl": null,
                 "fin": false,
                 "bookmark": true
-            },
-            {
-                "id": 2,
-                "userId": null,
-                "bucketName": "[버킷 이름]",
-                "content": null,
-                "createdDate": "2021-06-02 04:44:37",
-                "endDate": "2021-06-01 00:00:00",
-                "bucketState": 2,
-                "categoryId": 2,
-                "userProfileUrl": null,
-                "fin": false,
-                "bookmark": false
             }
         ],
         "bucketCount": 3
