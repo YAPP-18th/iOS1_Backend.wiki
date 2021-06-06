@@ -50,7 +50,9 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
                 "startDate": "2002-02-02 00:00:00",
                 "endDate": "2021-02-05 00:00:00",
                 "bucketState": "3",
-                "categoryId": 1
+                "categoryId": 1,
+                "fin": true,
+                "bookmark": true
             },
             {
                 "id": 2,
@@ -58,7 +60,9 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
                 "startDate": "2021-02-02 00:00:00",
                 "endDate": "2021-03-05 00:00:00",
                 "bucketState": "1",
-                "categoryId": 6
+                "categoryId": 6,
+                "fin": true,
+                "bookmark": true
             }
         ],
         "bucketCount": 2
