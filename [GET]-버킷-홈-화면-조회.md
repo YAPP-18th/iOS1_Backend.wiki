@@ -45,27 +45,46 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
     "data": {
         "buckets": [
             {
-                "id": 1,
-                "bucketName": "국내 한바퀴 돌아보기",
-                "startDate": "2002-02-02 00:00:00",
-                "endDate": "2021-02-05 00:00:00",
-                "bucketState": "3",
-                "categoryId": 1,
+                "id": 79,
+                "userId": null,
+                "bucketName": "string",
+                "content": null,
+                "createdDate": "2021-06-05 16:09:58",
+                "endDate": "2022-03-03 00:00:00",
+                "bucketState": 3,
+                "categoryId": 2,
+                "userProfileUrl": null,
                 "fin": true,
+                "bookmark": false
+            },
+            {
+                "id": 1,
+                "userId": null,
+                "bucketName": "규니",
+                "content": null,
+                "createdDate": "2021-06-02 04:35:42",
+                "endDate": "2020-02-02 00:00:00",
+                "bucketState": 2,
+                "categoryId": 2,
+                "userProfileUrl": null,
+                "fin": false,
                 "bookmark": true
             },
             {
                 "id": 2,
-                "bucketName": "취뽀 성공하기",
-                "startDate": "2021-02-02 00:00:00",
-                "endDate": "2021-03-05 00:00:00",
-                "bucketState": "1",
-                "categoryId": 6,
-                "fin": true,
-                "bookmark": true
+                "userId": null,
+                "bucketName": "[버킷 이름]",
+                "content": null,
+                "createdDate": "2021-06-02 04:44:37",
+                "endDate": "2021-06-01 00:00:00",
+                "bucketState": 2,
+                "categoryId": 2,
+                "userProfileUrl": null,
+                "fin": false,
+                "bookmark": false
             }
         ],
-        "bucketCount": 2
+        "bucketCount": 3
     }
 }
 ```
