@@ -38,27 +38,6 @@
 }
 ```
 
-#### ㅤ
-### < Fail >
-- 버킷 수정 권한 없는 경우
-```json
-{
-  "message": "User is not Authentication",
-  "status": 401,
-  "errors": [],
-  "code": "M005"
-}
-```
-
-- 버킷이 존재하지 않는 경우
-```json
-{
-    "message": " Entity Not Found",
-    "status": 400,
-    "errors": [],
-    "code": "C003"
-}
-```
 
 - state에 잘못된 value 입력한 경우
 ```json
