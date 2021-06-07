@@ -47,14 +47,20 @@ http://{{base_url}}/api/v2/search?type=my&keyword=여행
     "message": "검색 성공입니다.",
     "data": [
         {
-            "id": 1,
-            "bucketName": "규니",
-            "content": "[버킷 내용]",
-            "createdDate": "2021-06-02 04:35:42",
-            "endDate": "2020-02-02 00:00:00",
-            "bucketState": 2,
-            "fin": false,
-            "bookmark": true
+            "userId": 4,
+            "email": null,
+            "nickName": "",
+            "intro": "규니",
+            "profileUrl": "urll~~",
+            "friendStatus": 2
+        },
+        {
+            "userId": 3,
+            "email": null,
+            "nickName": "규니",
+            "intro": null,
+            "profileUrl": "urll~~",
+            "friendStatus": 1
         }
     ]
 }
