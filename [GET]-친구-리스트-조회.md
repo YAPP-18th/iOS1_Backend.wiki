@@ -19,22 +19,26 @@ http://{{base_url}}/api/v2/users/1/friends // 1번 user의 친구 리스트 조�
 ### < Success >
 ```json
 {
-  "status": 200,
-  "message": "친구 목록입니다.",
-  "data": [
-    {
-      "userId": 137,
-      "email": "ayong@naver.com",
-      "intro": "친구리스트 테스트",
-      "profileUrl": null
-    },
-    {
-      "userId": 3,
-      "email": "Docker@naver.com",
-      "intro": null,
-      "profileUrl": "urll~~"
-    }
-  ]
+    "status": 200,
+    "message": "친구 목록입니다.",
+    "data": [
+        {
+            "userId": 137,
+            "email": "ayong@naver.com",
+            "nickName": null,
+            "intro": "친구리스트 테스트",
+            "profileUrl": "sdsdsdsdsd",
+            "friendStatus": 2
+        },
+        {
+            "userId": 4,
+            "email": "local@naver.com",
+            "nickName": null,
+            "intro": "규니",
+            "profileUrl": "urll~~",
+            "friendStatus": 2
+        }
+    ]
 }
 ```
 
