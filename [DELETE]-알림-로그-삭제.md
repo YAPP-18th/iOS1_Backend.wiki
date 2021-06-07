@@ -1,7 +1,9 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| DELETE    | /api/v2/alarm/{alarmId} | 알람 로그 삭제 |
+| DELETE    | /api/v2/alarm/{alarmId}?alarm_status=1 | 알람 로그 삭제 |
+
+- alarm_status: 1(전체 알람), 2(친구 알람)
 
 <br>
 
