@@ -53,8 +53,9 @@
 - 서버 에러
 ```json
 {
+    "message": "Server Error",
     "status": 500,
-    "message": "서버 내부 에러입니다."
+    "errors": [],
+    "code": "C004"
 }
 ```
-
