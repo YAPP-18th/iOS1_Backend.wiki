@@ -7,6 +7,7 @@
 - [[PUT] 프로필 수정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 - [[GET] 마이 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [[GET] 사용자 페이지](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%8E%98%EC%9D%B4%EC%A7%80)
+- [[GET] 친구 리스트](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%B9%9C%EA%B5%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 - [[GET] 닉네임 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
 - [[GET] 이메일 존재 여부](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A1%B4%EC%9E%AC-%EC%97%AC%EB%B6%80)
 - [[POST] 이메일 인증 코드 전송](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%EC%A0%84%EC%86%A1)
@@ -26,11 +27,10 @@
 ### Search - 정균
 - [[GET] Bucket, User, Bookmark 검색](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EA%B2%80%EC%83%89)
 
-### Follow - 아영 & 정균
+### Follow - 정균
 
-- [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD) - 정균
-- [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88) - 정균
-- [[GET] 친구 리스트](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EC%B9%9C%EA%B5%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) - 아영
+- [[POST] 친구 요청](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD)
+- [[POST] 친구 수락, 거절](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EC%88%98%EB%9D%BD,-%EA%B1%B0%EC%A0%88)
 
 ### Image - 아영
 - [[POST] 이미지 Upload](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPOST%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-Upload)
