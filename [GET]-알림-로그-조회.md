@@ -23,6 +23,7 @@
             "message": "팔로 승낙 메세지",
             "profileUrl": "urll~~",
             "friendStatus": 2,
+            "alarmStatus": 2,
             "createdAt": "2021-06-06 19:20:03"
         },
         {
@@ -32,7 +33,8 @@
             "title": "제목1",
             "message": "메세지1",
             "profileUrl": null,
-            "friendStatus": null,
+            "friendStatus": 0,
+            "alarmStatus": 1,
             "createdAt": "2021-06-07"
         },
         {
@@ -42,12 +44,15 @@
             "title": "제목2",
             "message": "메세지2",
             "profileUrl": null,
-            "friendStatus": null,
+            "friendStatus": 0,
+            "alarmStatus": 1,
             "createdAt": "2021-06-10"
         }
     ]
 }
 ```
+
+- alarmStatus : 1(전체알람), 2(친구 알람)
 
 #### ㅤ
 ### < Fail >
