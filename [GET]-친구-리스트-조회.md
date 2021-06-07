@@ -10,7 +10,7 @@
 
 ### 예시
 ```
-http://{{base_url}}/api/v2//users/1/friends // 1번 user의 친구 리스트 조회
+http://{{base_url}}/api/v2/users/1/friends // 1번 user의 친구 리스트 조회
 ```
 
 
