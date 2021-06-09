@@ -24,10 +24,13 @@
 ```json
 {
   "email": "[이메일]",
-  "socialId": "[소셜고유ID]"
+  "socialId": "[소셜고유ID]",
+  "deviceToken": "[디바이스토큰]"
 }
 ```
-email은 빈문자열("") 이거나 이메일 형식을 따라야 합니다.
+email이 없는 경우 null로 요청합니다. 있는 경우 이메일 형식을 따라야 합니다.<br>
+socialId, deviceToken 필수값입니다.
+
 
 #### ㅤ
 ## Response
@@ -78,22 +81,6 @@ email은 빈문자열("") 이거나 이메일 형식을 따라야 합니다.
       }
    ],
   "code": "C005"
-}
-```
-
-- 이메일 null인 경우
-```json
-{
-  "message": " Invalid Input Value",
-  "status": 400,
-  "errors": [
-    {
-      "field": "email",
-      "value": "",
-      "reason": "널이어서는 안됩니다"
-    }
-  ],
-  "code": "C001"
 }
 ```
 
