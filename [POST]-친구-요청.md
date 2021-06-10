@@ -1,6 +1,6 @@
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /api/v2/follow/request/{friendId} | 친구 요청 |
+| POST    | /api/v2/friend/{friendId}/request | 친구 요청 |
 
 <br>
 
