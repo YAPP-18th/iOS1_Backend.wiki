@@ -1,7 +1,7 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ---------------------------- | --------- |
-| POST    | /api/v2/follow/{friendId}/{alarmId}?accept=true | 친구 요청 수락, 거절 |
+| POST    | /api/v2/friend/{friendId}/{alarmId}?accept=true | 친구 요청 수락, 거절 |
 
 - accept: true 수락, false 거절
 
