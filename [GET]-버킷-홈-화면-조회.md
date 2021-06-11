@@ -78,6 +78,8 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
 }
 ```
 
+- alarmCheck: true(최신 알림 로그 확인 함), false(최신 알림 로그 확인 안함)
+
 #### ㅤ
 ### < Fail >
 
