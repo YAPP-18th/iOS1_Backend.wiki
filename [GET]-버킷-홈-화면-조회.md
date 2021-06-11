@@ -55,7 +55,8 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
                 "categoryId": 2,
                 "userProfileUrl": null,
                 "fin": true,
-                "bookmark": false
+                "bookmark": false,
+                "alarmCheck": false
             },
             {
                 "id": 1,
@@ -68,7 +69,8 @@ http://{{base_url}}/api/v2/buckets?state=1&category=1&sort=1
                 "categoryId": 2,
                 "userProfileUrl": null,
                 "fin": false,
-                "bookmark": true
+                "bookmark": true,
+                "alarmCheck": true
             }
         ],
         "bucketCount": 3
