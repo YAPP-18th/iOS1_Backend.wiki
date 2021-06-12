@@ -24,7 +24,6 @@
 - [[GET] Bucket 리스트 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C) - 정균
 - [[GET] Bucket 상세 조회](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BGET%5D-%EB%B2%84%ED%82%B7-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) - 정균
 - [[PUT] Bookmark 설정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-Bookmark-%EC%84%A4%EC%A0%95) - 아영
-- [[PUT] Bucket 완료](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-Bucket-%EC%99%84%EB%A3%8C) - 아영
 - [[PUT] 버킷 핀 설정](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-%EB%B2%84%ED%82%B7-%ED%95%80-%EC%84%A4%EC%A0%95) - 정균
 - [[PUT] 버킷 상태 변경](https://github.com/YAPP-18th/iOS1_Backend/wiki/%5BPUT%5D-%EB%B2%84%ED%82%B7-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD) - 정균
 
