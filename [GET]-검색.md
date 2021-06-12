@@ -66,6 +66,8 @@ http://{{base_url}}/api/v2/search?type=my&keyword=여행
 }
 ```
 
+- friendStatus: 1(친구), 2(요청 중), 3(친구 아님)
+
 <br>
 
 ## 나의 버킷 검색
