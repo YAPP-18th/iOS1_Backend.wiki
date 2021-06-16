@@ -52,6 +52,16 @@
 }
 ```
 
+- alarmId: 알람 고유 ID (친구 알람, 전체 알람 각각 고유 ID 가지고 있음)
+- myUserId: 친구 알람일 경우 null 이 아님(말 그대로 자기 UserId)
+- friendId: 친구 알림일 경우 null이 아님(친구 요청한 친구 UserId)
+- title: 알람 제목
+- message: 알람 메세지
+- profileUrl: 친구 알람에서 프로필 이미지
+- friendStatus: 1(친구), 2(요청중), 0(친구 알람 아니고 전체알람 일 때 0)
+- alarmStatus: 1(전체알람), 2(친구 알람)
+- createdAt: 알람 온 시간
+
 - alarmStatus : 1(전체알람), 2(친구 알람)
 
 #### ㅤ
