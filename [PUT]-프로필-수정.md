@@ -24,10 +24,9 @@
 ## Request Body
 ```json
 {
-  "email": "test@naver.com",
   "intro": "테스트입니다.",
-  "nickname": "test",
-  "password": "test"
+  "nickname": "테스트",
+  "profileUrl": "테스트.png"
 }
 ```
 
