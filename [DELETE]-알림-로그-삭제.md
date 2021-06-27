@@ -24,7 +24,7 @@
 ## Response
 
 ### < Success >
-- 자체 로그인 예시
+- 알람 로그 삭제
 ```json
 {
     "status": 200,
