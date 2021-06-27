@@ -26,9 +26,11 @@ http://{{base_url}}/api/v2/users/1
 ## Response
 ### < Success >
 1. 친구인 사용자 페이지 조회
-```
-사용자 정보, isFriend=true, 버킷 수, 친구 수, 북마크 리스트(북마크 수 포함), 버킷 리스트를 응답합니다.
-```
+
+> 사용자 정보, isFriend=true, 버킷 수, 친구 수, 북마크 리스트(북마크 수 포함), 버킷 리스트를 응답합니다.
+
+<br> 
+
 ```json
 {
   "status": 200,
