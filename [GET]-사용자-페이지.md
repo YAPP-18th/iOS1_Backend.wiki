@@ -128,7 +128,7 @@ http://{{base_url}}/api/v2/users/1
       "bookmarkList": [],
       "bookMarkCount": 0
     },
-    "isFriend": false
+    "isFriend": 3
   }
 }
 ```
