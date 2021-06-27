@@ -69,7 +69,7 @@ http://{{base_url}}/api/v2/users/1
       ],
       "bookMarkCount": 3
     },
-    "isFriend": true,
+    "isFriend": 1,
     "bucket": [
       {
         "id": 58,
@@ -102,7 +102,7 @@ http://{{base_url}}/api/v2/users/1
 
 2. 친구가 아닌 사용자 페이지 조회 
 ```
-사용자 정보, isFriend=false, 버킷 수, 친구 수, 북마크 리스트(북마크 수 포함)를 응답합니다.
+사용자 정보, isFriend=1(친구), 2(요청중), 3(찬구 아님), 버킷 수, 친구 수, 북마크 리스트(북마크 수 포함)를 응답합니다.
 ```
 
 ```json
